@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <style>
+      h4 {
+        color: black;
+      }
+      @import url("https://fonts.googleapis.com/css2?family=Amiri:ital@1&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Amiri", serif;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1366px;
+        height: 10vh;
+        margin: 0 auto;
+        padding: 0rem;
+      }
+
+      nav .logo {
+        display: flex;
+        font-size: 2rem;
+        align-items: center;
+      }
+
+      nav .logo i {
+        color: #daa530;
+        padding-left: 0.75rem;
+      }
+
+      nav .logo h4 {
+        font-family: "Amiri", serif;
+      }
+
+      nav .nav-items {
+        display: flex;
+        list-style-type: none;
+      }
+
+      nav .nav-items .nav-item {
+        padding: 0 1rem;
+      }
+
+      nav .nav-link {
+        text-decoration: none;
+        color: #008b8b;
+        font-size: 1.4rem;
+      }
+
+      nav .nav-link:hover {
+        color: #daa530;
+      }
+
+      /* HERO SECTION */
+
+      .hero {
+        background-color: #f8f8f8;
+      }
+
+      .hero-section {
+        max-width: 1366px;
+        height: 90vh;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0 auto;
+        padding: 0 5rem;
+      }
+
+      .hero-section .content {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .hero-section h4 {
+        color: #b78928;
+        font-size: 1.6rem;
+        margin-bottom: 1rem;
+      }
+
+      .hero-section .content h1 {
+        font-size: 2.6rem;
+        margin-bottom: 1rem;
+      }
+
+      .hero-section p {
+        color: rgb(38, 38, 38);
+        font-size: 1.4rem;
+      }
+
+      .hero-section p span {
+        color: #b78928;
+      }
+
+      .btn {
+        width: 10rem;
+        margin-top: 3rem;
+        border-radius: 0.5rem;
+        outline: none;
+        border: none;
+        padding: 0.75rem 1.5rem;
+        background-color: #b78928;
+      }
+
+      .btn:hover {
+        background-color: #ad8f4c;
+        cursor: pointer;
+      }
+
+      .btn a {
+        text-decoration: none;
+        color: #ffffff;
+        font-size: 1.4rem;
+      }
+
+      /* features section */
+
+      section.features {
+        padding: 2rem 0;
+        background-color: #f8f7fc;
+      }
+
+      section.features .features-section {
+        max-width: 1366px;
+        margin: 0 auto;
+        padding: 0 5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .features-section h4 {
+        color: #daa530;
+        font-size: 1.6rem;
+        margin-bottom: 2rem;
+      }
+
+      .features-section .qualities {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .features-section .qualities .quality {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: #ffffff;
+        padding: 2rem;
+        max-width: 17rem;
+        border-radius: 1rem;
+        margin: 1rem;
+      }
+
+      .features-section .qualities .quality:hover {
+        border: 2px solid #daa530;
+      }
+
+      .qualities .quality i {
+        font-size: 2rem;
+        color: #daa530;
+        margin-bottom: 1rem;
+      }
+
+      .qualities .quality p {
+        font-size: 1.6rem;
+        text-align: center;
+        color: #606061;
+      }
+    </style>
+    <title>موقع تراث</title>
+  </head>
+  <body>
+    <!-- NAVBAR SECTION -->
+    <nav>
+      <div class="logo">
+        <i class="fa-solid fa-shirt"></i>
+        <h4>موقع تراث</h4>
+      </div>
+      <ul class="nav-items">
+        <li class="nav-item">
+          <a href="#" class="nav-link">الصفحة الرئسية</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">أقسام</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">الخريطة الجغرافية</a>
+        </li>
+      </ul>
+    </nav>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-section">
+        <div class="content">
+          <h4>تسوق وانت مرتاح. وبشكل أمن</h4>
+          <h1>تراثنا حاضرنا ومستقبلنا</h1>
+          <p>
+            تراث هو موقع لبيع الالبسة التراثية
+            <span>تراثنا منبع الحكاية</span>
+          </p>
+          <button class="btn">
+            <a href="#">المناطق</a>
+          </button>
+        </div>
+        <div class="hero-imege">
+          <img
+            src="./imeges/- الصورة الرئيسية هيئة التراث تحتفي باليوم العالمي للتراث بفعاليات ثقافية متنوعة.png"
+            alt=""
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+
+    <section class="features">
+      <div class="features-section">
+        <h4>لماذا نحن افضل خيار؟</h4>
+        <div class="qualities">
+          <div class="quality">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>سرعة التوصيل</h3>
+            <p>طلبك راح يوصل خلال 2-5 أيام عمل</p>
+          </div>
+          <div class="quality">
+            <i class="fas fa-user-shield"></i>
+            <h3>حماية وأمان</h3>
+            <p>حماية أثناء الدفع الالكتروني</p>
+          </div>
+          <div class="quality">
+            <i class="fas fa-sort-amount-up-alt"></i>
+            <h3>تشكيلة واسعة</h3>
+            <p>أحدث الالبسة المتوفرة لدينا</p>
+          </div>
+          <div class="quality">
+            <i class="fas fa-phone-square"></i>
+            <h3>دعم الفني</h3>
+            <p>دعم فني على مدار 24 ساعة لحل المشكلة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
